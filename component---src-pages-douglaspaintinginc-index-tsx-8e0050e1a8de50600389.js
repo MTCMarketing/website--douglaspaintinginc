@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkslap_kommerce_web=self.webpackChunkslap_kommerce_web||[]).push([[308],{7307:function(e,l,a){a.r(l);var u=a(7294),c=a(4453);l.default=()=>u.createElement(c.default,null)}}]);
+//# sourceMappingURL=component---src-pages-douglaspaintinginc-index-tsx-8e0050e1a8de50600389.js.map
